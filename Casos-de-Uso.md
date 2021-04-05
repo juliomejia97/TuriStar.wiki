@@ -7,7 +7,7 @@
 |**Descripción**|El sistema le permite al usuario registrarse a la aplicación Turistar|
 |**Actores**|Visitante|
 |**Precondiciones**|NA|
-|** **||**Flujo General**|
+||**Flujo General**|
 |**1**|El usuario da clic al botón de “Registrarse” en la landing page del sistema Turistar|
 |**2**|El sistema le solicita al usuario el nombre, el correo electrónico, contraseña|
 |**3**|El sistema verifica la información suministrada|
