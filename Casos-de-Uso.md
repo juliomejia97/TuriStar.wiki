@@ -13,7 +13,7 @@
 [7. Consultar Reservas](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#consultar-reservas)\
 [8. Cancelar Reservas](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#cancelar-reserva)\
 [9. Gestionar Planes de Hotel](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#gestionar-planes-de-hotel)\
-[10. Iniciar Sesión] (https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#iniciar-sesi%C3%B3n) \
+[10. Iniciar Sesión] (https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso#iniciar-sesi%C3%B3n) \
 [11. Cerrar Sesión] (https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#cerrar-sesi%C3%B3n) \
 [12. Reservar Tour](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#reservar-tour)\
 [13. Gestionar Sitio Turístico](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#gestionar-sitio-tur%C3%ADstico)\
