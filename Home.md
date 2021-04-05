@@ -25,3 +25,11 @@
 
 ## Introducción
 El propósito del presente documento consiste en especificar la recolección de requerimientos de la aplicación web TuriStar, un sistema de turismo en el cual se pueden ver sitios turísticos y toures de diferentes ciudades y reservar planes de hotel y pasajes de viaje. Este documento parte de detallar los requerimientos identificados en el sistema y documenta los casos de uso correspondientes. Finalmente, se detallan los diagramas de bundle context y del modelo de dominio para la aplicación.
+
+## Actores del sistema
+
+|**Actor**|**Descripción**|**Privilegios**|
+| - | - | - |
+|**Visitante**|Usuario no autenticado en el sistema, puede consultar información acerca de sitios turísticos, toures, filtrar información por ciudades y registrarse en el sistema.|- Acceso a las páginas de consulta de información|
+|**Usuario**|Usuario autenticado en el sistema, al igual que un visitante puede consultar información de sitios turísticos y de toures, adicionalmente, puede reservar planes de hotel y pasajes, recomendar y reservar toures, escribir reseñas y administrar su perfil de usuario.|<p>- Acceso a las páginas de consulta de información</p><p>- Acceso al portal de usuario</p><p>- Acceso a los servicios de reserva y de reseña</p><p></p>|
+|**Administrador**|Usuario administrador del sistema, tiene privilegios para la creación, edición, actualización y eliminación de los datos relacionados con sitios turísticos, ciudades, hoteles y otros usuarios.|<p>- Acceso a las páginas de consulta de información.</p><p>- Acceso al portal de administrador</p>|
