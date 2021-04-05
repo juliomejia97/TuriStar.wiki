@@ -5,21 +5,21 @@
 
 
 [1. Registrarse](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso#registrarse)\
-[2. Comparar Tour](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#comparar-tour)\
-[3. Comparar Tour por Características](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#consultar-tour-por-caracter%C3%ADsticas)\
-[4. Detallar Tour](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#detallar-tour)\
-[5. Gestionar Ciudades](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#gestionar-ciudades)\
-[6. Crear Reserva de Plan de Hotel](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#crear-reserva-de-plan-hotel)\
-[7. Consultar Reservas](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#consultar-reservas)\
-[8. Cancelar Reservas](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#cancelar-reserva)\
-[9. Gestionar Planes de Hotel](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#gestionar-planes-de-hotel)\
+[2. Comparar Tour](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso#comparar-tour)\
+[3. Comparar Tour por Características](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso#consultar-tour-por-caracter%C3%ADsticas)\
+[4. Detallar Tour](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso#detallar-tour)\
+[5. Gestionar Ciudades](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso#gestionar-ciudades)\
+[6. Crear Reserva de Plan de Hotel](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso#crear-reserva-de-plan-hotel)\
+[7. Consultar Reservas](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso#consultar-reservas)\
+[8. Cancelar Reservas](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso#cancelar-reserva)\
+[9. Gestionar Planes de Hotel](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso#gestionar-planes-de-hotel)\
 [10. Iniciar Sesión](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso#iniciar-sesi%C3%B3n) \
-[11. Cerrar Sesión](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#cerrar-sesi%C3%B3n) \
-[12. Reservar Tour](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#reservar-tour)\
-[13. Gestionar Sitio Turístico](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#gestionar-sitio-tur%C3%ADstico)\
-[14. Notificador Administrador](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#notificar-administrador)\
-[15. Revisar Resevas](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#revisar-reservas) \
-[16. Recomendar Plan de Hotel](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#recomendar-planes-de-hoteles)
+[11. Cerrar Sesión](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso#cerrar-sesi%C3%B3n) \
+[12. Reservar Tour](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso#reservar-tour)\
+[13. Gestionar Sitio Turístico](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso#gestionar-sitio-tur%C3%ADstico)\
+[14. Notificador Administrador](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso#notificar-administrador)\
+[15. Revisar Resevas](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso#revisar-reservas) \
+[16. Recomendar Plan de Hotel](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso#recomendar-planes-de-hoteles)
 
 ### Registrarse
 
