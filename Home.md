@@ -1,4 +1,4 @@
-# :hotel: Bienvenidos a Tutistar Wiki!:hotel:
+# :hotel: Bienvenidos a TutiStar Wiki!:hotel:
 
 ## Integrantes
  - <span style="color: blue">Julio Andrés Mejía Vera</span> \
