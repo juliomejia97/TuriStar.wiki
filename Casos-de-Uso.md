@@ -1,7 +1,7 @@
 ## Diagrama de Casos de Uso
 ![Diagrama de Casos de Uso|12X12](https://github.com/juliomejia97/TuriStar/blob/main/images/Casos%20de%20Uso%20Turistar-Diagrama%20CU.png)
 
-## Especificación de Requisitos
+## :bookmark_tabs: Especificación de Requisitos:bookmark_tabs:
 |**Caso de uso**|Registrarse|
 | :-: | :-: |
 |**Descripción**|El sistema le permite al usuario registrarse a la aplicación Turistar|
