@@ -5,6 +5,21 @@
 
 
 [1. Registrarse](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#bookmark_tabs-especificaci%C3%B3n-de-requisitosbookmark_tabs)
+[2. Comparar Tour](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#comparar-tour)
+[3. Comparar Tour por Características](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#consultar-tour-por-caracter%C3%ADsticas)
+[4. Detallar Tour](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#detallar-tour)
+[5. Gestionar Ciudades](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#gestionar-ciudades)
+[6. Crear Reserva de PLan de Hotel](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#crear-reserva-de-plan-hotel)
+[7. Consultar Reservas](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#consultar-reservas)
+[8. Cancelar Reservas](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#cancelar-reserva)
+[9. Gestionar Planes de Hotel](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#gestionar-planes-de-hotel)
+[10. Iniciar Sesión] (https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#iniciar-sesi%C3%B3n)
+[11. Cerrar Sesión] (https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#cerrar-sesi%C3%B3n)
+[12. Reservar Tour](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#reservar-tour)
+[13. Gestionar Sitio Turístico](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#gestionar-sitio-tur%C3%ADstico)
+[14. Notificador Administrador](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#notificar-administrador)
+[15. Revisar Resevas] (https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#revisar-reservas)
+[16. Recomendar Plan de Hotel] (https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#recomendar-planes-de-hoteles)
 
 ### Registrarse
 
@@ -33,7 +48,7 @@
 |**3.3**|El sistema vuelve al paso 2 del Flujo General|
 |**Postcondiciones**|El usuario inicia sesión de forma automática|
 
-
+### Comparar Tour
 
 |**Caso de uso**|**Comparar tour**|
 | :-: | :-: |
@@ -52,8 +67,7 @@
 |**2**|Vuelve al punto 3 del Flujo General|
 |**Postcondiciones**|NA|
 
-
-
+### Consultar tour por características
 
 |**Caso de uso**|Consultar tour por características|
 | :-: | :-: |
@@ -72,6 +86,7 @@
 |**3.3**|El sistema vuelve al paso 2 del Flujo General|
 |**Postcondiciones**|NA|
 
+### Detallar tour
 
 |**Caso de uso**|**Detallar tour**|
 | :-: | :-: |
@@ -84,8 +99,7 @@
 ||**Flujo de excepción**|
 |**Postcondiciones**|NA|
 
-
-
+### Gestionar Ciudades
 
 |**Caso de uso**|Gestionar Ciudades|
 | :-: | :-: |
@@ -109,6 +123,7 @@
 |**3.3**|Vuelve al paso 3 del Flujo General|
 |**Postcondiciones**|La ciudad se ha actualizado|
 
+### Crear reserva de plan hotel
 
 |**Caso de uso**|Crear reserva de plan hotel|
 | :-: | :-: |
@@ -139,6 +154,7 @@
 |**5.2**|El sistema continua el flujo en el paso 7|
 |**Postcondiciones**|Se notifica al administrador que la reserva fue realizada de forma exitosa. Ver CU “Notificar administrador”|
 
+### Consultar Reservas
 
 |**Caso de uso**|**Consultar reservas**|
 | :-: | :-: |
@@ -155,6 +171,7 @@
 |**3.2**|El sistema muestra el mensaje en pantalla “No hay reservas”|
 |**Postcondiciones**|NA|
 
+### Cancelar Reserva
 
 |**Caso de uso**|**Cancelar reserva**|
 | :-: | :-: |
@@ -175,8 +192,9 @@
 |**3.3**|El sistema vuelve al paso 3|
 |**Postcondiciones**|Se notifica al administrador que la reserva fue cancelada de forma exitosa. Ver CU “Notificar administrador”.|
 
+### Gestionar Planes de hotel
 
-|**Caso de uso**|**Gestionar Plane**s de hotel|
+|**Caso de uso**|**Gestionar Planes de hotel**|
 | :-: | :-: |
 |**Descripción**|El sistema le permite al Administrador actualizar los planes de hotel del sistema.|
 |**Actores**|Administrador|
@@ -205,6 +223,7 @@
 
 
 
+### Iniciar Sesión
 
 |**Caso de uso**|Iniciar Sesión|
 | :-: | :-: |
@@ -234,6 +253,7 @@
 |**Postcondiciones**|El usuario tiene acceso a la aplicación|
 
 
+### Cerrar Sesión
 
 |**Caso de uso**|Cerrar Sesión|
 | :-: | :-: |
@@ -252,7 +272,7 @@
 |**3.2**|El sistema no cierra la sesión y se mantiene en la página en la que se encontraba el usuario|
 |**Postcondiciones**|El sistema cierra la sesión del usuario|
 
-
+### Reservar Tour
 
 |**Caso de uso**|Reservar tour|
 | :-: | :-: |
@@ -269,9 +289,7 @@
 |**7**|El sistema reserva el Tour para el usuario|
 |**Postcondiciones**|El sistema relaciona la reserva de un Tour a un usuario.|
 
-
-
-
+### Gestionar Sitio Turístico
 
 |**Caso de uso**|**Gestionar Sitio Turístico**|
 | :-: | :-: |
@@ -297,6 +315,7 @@
 |**Postcondiciones**|El sitio turístico se ha actualizado|
 
 
+### Notificar Administrador
 
 |**Caso de uso**|**Notificar Administrador**|
 | :-: | :-: |
@@ -309,6 +328,7 @@
 |**Postcondiciones**|El usuario administrador es notificado exitosamente|
 
 
+### Revisar reservas
 
 |**Caso de uso**|**Revisar reservas**|
 | :-: | :-: |
@@ -322,7 +342,7 @@
 |**4**|El sistema le muestra al usuario la información de la reserva |
 |**Postcondiciones**|NA|
 
-
+### Recomendar planes de hoteles
 |**Caso de uso**|**Recomendar planes de hoteles**|
 | :-: | :-: |
 |**Descripción**|El sistema le recomienda al usuario planes de hotel relacionados con el tour seleccionado|
