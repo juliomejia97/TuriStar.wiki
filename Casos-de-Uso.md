@@ -4,7 +4,7 @@
 ## :bookmark_tabs: Especificación de Requisitos:bookmark_tabs:
 
 
-[1. Registrarse](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#bookmark_tabs-especificaci%C3%B3n-de-requisitosbookmark_tabs)\
+[1. Registrarse](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso#registrarse)\
 [2. Comparar Tour](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#comparar-tour)\
 [3. Comparar Tour por Características](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#consultar-tour-por-caracter%C3%ADsticas)\
 [4. Detallar Tour](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#detallar-tour)\
