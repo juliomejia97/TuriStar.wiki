@@ -9,7 +9,7 @@
 [3. Comparar Tour por Características](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#consultar-tour-por-caracter%C3%ADsticas)\
 [4. Detallar Tour](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#detallar-tour)\
 [5. Gestionar Ciudades](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#gestionar-ciudades)\
-[6. Crear Reserva de PLan de Hotel](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#crear-reserva-de-plan-hotel)\
+[6. Crear Reserva de Plan de Hotel](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#crear-reserva-de-plan-hotel)\
 [7. Consultar Reservas](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#consultar-reservas)\
 [8. Cancelar Reservas](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#cancelar-reserva)\
 [9. Gestionar Planes de Hotel](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#gestionar-planes-de-hotel)\
