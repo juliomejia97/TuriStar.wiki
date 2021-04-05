@@ -18,7 +18,7 @@
 [12. Reservar Tour](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#reservar-tour)\
 [13. Gestionar Sitio Turístico](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#gestionar-sitio-tur%C3%ADstico)\
 [14. Notificador Administrador](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#notificar-administrador)\
-[15. Revisar Resevas] (https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#revisar-reservas)\
+[15. Revisar Resevas] (https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#revisar-reservas) \
 [16. Recomendar Plan de Hotel] (https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#recomendar-planes-de-hoteles)\
 
 ### Registrarse
