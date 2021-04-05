@@ -19,7 +19,7 @@
 
 ## Tabla de contenidos
 
-[**1. Casos de Uso** ](https://github.com/juliomejia97/TuriStar/wiki/Use-Cases)\
+[**1. Casos de Uso** ](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso)\
 [**2. End Points** ](https://github.com/juliomejia97/TuriStar/wiki/Endpoints)\
 [**3. Bundle Context** ](https://github.com/juliomejia97/TuriStar/wiki/Bundle-Context)
 
