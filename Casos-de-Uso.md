@@ -4,22 +4,22 @@
 ## :bookmark_tabs: Especificación de Requisitos:bookmark_tabs:
 
 
-[1. Registrarse](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#bookmark_tabs-especificaci%C3%B3n-de-requisitosbookmark_tabs)
-[2. Comparar Tour](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#comparar-tour)
-[3. Comparar Tour por Características](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#consultar-tour-por-caracter%C3%ADsticas)
-[4. Detallar Tour](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#detallar-tour)
-[5. Gestionar Ciudades](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#gestionar-ciudades)
-[6. Crear Reserva de PLan de Hotel](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#crear-reserva-de-plan-hotel)
-[7. Consultar Reservas](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#consultar-reservas)
-[8. Cancelar Reservas](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#cancelar-reserva)
-[9. Gestionar Planes de Hotel](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#gestionar-planes-de-hotel)
-[10. Iniciar Sesión] (https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#iniciar-sesi%C3%B3n)
-[11. Cerrar Sesión] (https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#cerrar-sesi%C3%B3n)
-[12. Reservar Tour](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#reservar-tour)
-[13. Gestionar Sitio Turístico](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#gestionar-sitio-tur%C3%ADstico)
-[14. Notificador Administrador](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#notificar-administrador)
-[15. Revisar Resevas] (https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#revisar-reservas)
-[16. Recomendar Plan de Hotel] (https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#recomendar-planes-de-hoteles)
+[1. Registrarse](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#bookmark_tabs-especificaci%C3%B3n-de-requisitosbookmark_tabs)\
+[2. Comparar Tour](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#comparar-tour)\
+[3. Comparar Tour por Características](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#consultar-tour-por-caracter%C3%ADsticas)\
+[4. Detallar Tour](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#detallar-tour)\
+[5. Gestionar Ciudades](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#gestionar-ciudades)\
+[6. Crear Reserva de PLan de Hotel](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#crear-reserva-de-plan-hotel)\
+[7. Consultar Reservas](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#consultar-reservas)\
+[8. Cancelar Reservas](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#cancelar-reserva)\
+[9. Gestionar Planes de Hotel](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#gestionar-planes-de-hotel)\
+[10. Iniciar Sesión] (https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#iniciar-sesi%C3%B3n)\
+[11. Cerrar Sesión] (https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#cerrar-sesi%C3%B3n)\
+[12. Reservar Tour](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#reservar-tour)\
+[13. Gestionar Sitio Turístico](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#gestionar-sitio-tur%C3%ADstico)\
+[14. Notificador Administrador](https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#notificar-administrador)\
+[15. Revisar Resevas] (https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#revisar-reservas)\
+[16. Recomendar Plan de Hotel] (https://github.com/juliomejia97/TuriStar/wiki/Casos-de-Uso/_edit#recomendar-planes-de-hoteles)\
 
 ### Registrarse
 
