@@ -1,6 +1,6 @@
 ## Documentación Endpoints
 
-### Usuario
+### :information_desk_person: Usuario :information_desk_person:
 
 |**Nombre**|**CU relacionado**|**Verbo  HTTP**|**Ruta**|**Body**|
 | :-: | :-: | :-: | :-: | :-: |
@@ -11,7 +11,7 @@
 |**logout**|Cerrar sesión|POST|/user/logout||
 
 
-### HotelPlanBooking
+### :page_with_curl: HotelPlanBooking :page_with_curl:
 
 
 |**Nombre**|**CU relacionado**|**Verbo  HTTP**|**Ruta**|**Body**|
@@ -20,7 +20,7 @@
 |**Get hotel plans**|Consultar reservas|GET|/HotelPlanBooking/{user Id}||
 |**Cancel hotel plan**|Cancelar reserva|DELETE|/HotelPlanBooking/{id}||
 
-###  TourBooking
+###  :airplane: TourBooking :airplane:
 
 
 |**Nombre**|**CU relacionado**|**Verbo  HTTP**|**Ruta**|**Body**|
@@ -29,7 +29,7 @@
 |**Get tour bookings**|Consultar reservas|GET|/TourBooking/{userId}||
 |<p>**Cancel tour** </p><p>**booking**</p>|Cancelar reserva|DELETE|/TourBooking/{id}||
 
-### Tour
+### :speedboat: Tour :speedboat:
 
 
 |**Nombre**|**CU relacionado**|**Verbo  HTTP**|**Ruta**|**Body**|
@@ -37,7 +37,7 @@
 |**Consultar Tour**|Consultar Tour por características|GET|/Tour/ {Fecha}?{Nombre}?{Precio}?{Ciudad}?{Cantidad de Personas}||
 |**Obtener Tour por ID**|Comparar Toures, Detallar Tour|Get|/Tour/{id}||
 
-### City
+### :city_sunrise: City :city_sunrise:
 
 
 |**Nombre**|**CU relacionado**|**Verbo  HTTP**|**Ruta**|**Body**|
@@ -48,7 +48,7 @@
 |**Actualizar Ciudad**|Gestionar Ciudades|PUT|/admin/Ciudad|<p>- ID Ciudad: Integer</p><p>- Nombre Ciudad: String</p><p>- Nombre País: String</p>|
 |**Eliminar Ciudad**|Gestionar Ciudades|DELETE|/admin/Ciudad/{id}||
 
-### TourSpot
+### :handbag: TourSpot :handbag:
 
 
 |**Nombre**|**CU relacionado**|**Verbo  HTTP**|**Ruta**|**Body**|
@@ -57,7 +57,7 @@
 |**DeleteTourSpot**|Gestionar Sitios turísticos – Gestionar Ciudades|Delete|/admin/TourSpot||
 |**UpdateTourSpot**|Gestionar Sitios turísticos – Gestionar Ciudades|PUT|/admin/TourSpot||
 
-### Hotel
+### :hotel: Hotel :hotel:
 
 
 |**Nombre**|**CU relacionado**|**Verbo  HTTP**|**Ruta**|**Body**|
@@ -68,7 +68,7 @@
 |**Update Hotel**|Gestionar Hoteles|PUT|/Hotel|<p>- ID del Hotel: Integer</p><p>- Nombre Hotel: String</p><p>- Estrellas: Double</p><p>- Dirección: String</p><p>- Photos: URL</p>|
 |**Delete Hotel**|Gestionar Hotel|DELETE|/Hotel/{id}||
 
-### HotelPlan
+### :tokyo_tower: HotelPlan :tokyo_tower:
 
 
 |**Nombre**|**CU relacionado**|**Verbo  HTTP**|**Ruta**|**Body**|
@@ -81,7 +81,7 @@
 |**Delete Hotel Plan**|Gestionar Plan Hoteles|DELETE|/admin/HotelPlan/{id}||
 |**Recommed Hotel Plan**|Recomendar planes de Hoteles|GET|/HotelPlan/recommend/{tourId}||
 
-### Ticket
+### :ticket: Ticket :ticket:
 
 
 |**Nombre**|**CU relacionado**|**Verbo  HTTP**|**Ruta**|**Body**|
