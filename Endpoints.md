@@ -42,10 +42,9 @@
 
 |**Nombre**|**CU relacionado**|**Verbo  HTTP**|**Ruta**|**Body**|
 | :-: | :-: | :-: | :-: | :-: |
-|**Crear Ciudad**|Gestionar Ciudades|POST|/admin/City|<p>- Nombre Ciudad: String</p><p>- Nombre País: String</p>|
-|**Obtener Ciudades**|Gestionar Ciudades|GET|/admin/City||
-|**Obtener Ciudad por ID**|Gestionar Ciudades|GET|/admin/Ciudad/{id}||
-|**Actualizar Ciudad**|Gestionar Ciudades|PUT|/admin/Ciudad|<p>- ID Ciudad: Integer</p><p>- Nombre Ciudad: String</p><p>- Nombre País: String</p>|
+|**Obtener Ciudades**|Gestionar Ciudades|GET|/admin/city/||
+|**Obtener Ciudad por ID**|Gestionar Ciudades|GET|/admin/city/{id}||
+|**Actualizar Ciudad**|Gestionar Ciudades|PUT|/admin/city/{id}|<p>- ID Ciudad: Integer</p><p>- Nombre Ciudad: String</p><p>- Nombre País: String</p>|
 |**Eliminar Ciudad**|Gestionar Ciudades|DELETE|/admin/Ciudad/{id}||
 
 ### :handbag: TourSpot :handbag:
