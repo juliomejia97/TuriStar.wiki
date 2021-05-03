@@ -304,7 +304,7 @@
 |**5**|El sistema valida la información suministrada|
 |**6**|El sistema le muestra al usuario un mensaje que el sitio turístico se ha actualizado|
 ||**Flujo de excepción**|
-||**Latitud y Longitud no son válidos**|
+||**Sitio Túristico Invalido**|
 |**5.1**|El sistema verifica que estos datos correspondan a un punto válido de la ciudad|
 |**5.2**|El sistema notifica al usuario que los puntos no son válidos.|
 |**5.3**|Vuelve al paso 5 del Flujo General|
