@@ -99,29 +99,37 @@
 ||**Flujo de excepción**|
 |**Postcondiciones**|NA|
 
-### Gestionar Ciudades
+### Gestionar Hoteles
 
-|**Caso de uso**|Gestionar Ciudades|
+|**Caso de uso**|Gestionar Hoteles|
 | :-: | :-: |
-|**Descripción**|El sistema le permite al Administrador actualizar las ciudades que ofertarán planes de hotel, así como tours.|
+|**Descripción**|El sistema le permite al Administrador actualizar los hoteles por ciudad que ofertarán planes de hotel.|
 |**Actores**|Administrador|
 |**Precondiciones**|El usuario administrador debe estar loggeado|
 ||**Flujo General**|
-|**1**|El usuario Administrador da clic al botón gestionar ciudades|
-|**2**|El sistema le muestra al usuario Administrador las ciudades que se encuentran almacenadas|
-|**3**|El usuario Administrador selecciona una de las ciudades a actualizar|
+|**1**|El usuario Administrador da clic al botón gestionar hoteles|
+|**2**|El sistema le muestra al usuario Administrador los hoteles por ciudad que se encuentran almacenados|
+|**3**|El usuario Administrador selecciona una de los hoteles a actualizar|
 |**4**|El sistema valida los cambios efectuados por el usuario Administrador|
 |**5**|El sistema le muestra un mensaje al usuario Administrador que su actualización ha sido existosa|
 ||**Flujo de excepción**|
 ||**Nombre de Ciudad invalido**|
-|**3.1**|El sistema verifica en una base de datos externa que la ciudad escrita por el usuario Administrador si existe|
-|**3.2**|El sistema notifica al usuario que la ciudad suministrada no existe.|
+|**3.1**|El sistema verifica en una base de datos externa que el hotel escrita por el usuario Administrador si existe|
+|**3.2**|El sistema notifica al usuario que el hotel suministrado no existe.|
 |**3.3**|Vuelve al paso 3 del Flujo General|
-||**Nombre del país vacío**|
-|**3.1**|El sisitema verifica si el nombre del país de la ciudad está vacío|
-|**3.2**|El sistema notifica al usuario Administrador que el país está vacío|
+||**Nombre del hotel vacío**|
+|**3.1**|El sistema verifica si el nombre del hotel está vacío|
+|**3.2**|El sistema notifica al usuario Administrador que el nombre del hotel está vacío|
 |**3.3**|Vuelve al paso 3 del Flujo General|
-|**Postcondiciones**|La ciudad se ha actualizado|
+||**Dirección del Hotel Vacía**|
+|**3.1**|El sistema verifica si la dirección del hotel está vacío|
+|**3.2**|El sistema notifica al usuario Administrador que la dirección del hotel está vacío|
+|**3.3**|Vuelve al paso 3 del Flujo General|
+||**Número de estrellas del Hotel no validas**|
+|**3.1**|El sistema verifica si el número de estrellas del hotel es mayor a 0 y menor que 5|
+|**3.2**|El sistema notifica al usuario Administrador que el número de estrellas del hotel no es válido|
+|**3.3**|Vuelve al paso 3 del Flujo General|
+|**Postcondiciones**|EL hotel se ha actualizado|
 
 ### Crear reserva de plan hotel
 
