@@ -44,8 +44,6 @@
 | :-: | :-: | :-: | :-: | :-: |
 |**Obtener Ciudades**|Gestionar Ciudades|GET|/admin/city/||
 |**Obtener Ciudad por ID**|Gestionar Ciudades|GET|/admin/city/{id}||
-|**Actualizar Ciudad**|Gestionar Ciudades|PUT|/admin/city/{id}|<p>- ID Ciudad: Integer</p><p>- Nombre Ciudad: String</p><p>- Nombre País: String</p>|
-|**Eliminar Ciudad**|Gestionar Ciudades|DELETE|/admin/Ciudad/{id}||
 
 ### :handbag: TourSpot :handbag:
 
