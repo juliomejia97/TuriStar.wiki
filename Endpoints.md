@@ -5,7 +5,7 @@
 |**Nombre**|**CU relacionado**|**Verbo  HTTP**|**Ruta**|**Body**|
 | :-: | :-: | :-: | :-: | :-: |
 |**login**|Iniciar sesión|POST|/user/login|<p>- Email: String</p><p>- Password: String</p>|
-|**register**|Registrarse|POST|/user/register|<p>- Email: String</p><p>- Password: String</p><p>- Name: String</p><p>- LastName: String</p>|
+|**register**|Registrarse|POST|/user/create|<p>- email: String</p><p>- password: String</p><p>- firstName: String</p><p>- lastName: String</p>|
 |<p>**Notify** </p><p>**admin**</p>|Notificar administardor |POST|/admin/notify|<p>- Message: String</p><p>- Subject: String</p>|
 |**View booking list**|Revisar reservas|GET|/admin/bookings||
 |**logout**|Cerrar sesión|POST|/user/logout||
